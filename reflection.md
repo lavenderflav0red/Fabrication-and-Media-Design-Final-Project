@@ -23,17 +23,19 @@ I combined the skills of 3D modeling and Twinery!  I really enjoyed the Twinery 
 
 *In 5–6 sentences: How did the project develop? What worked the way you expected, and what didn't? If you were to continue, what would you do differently?*
 
----
+This project developed mainly story first, and all the technical things after. I had started on the story, but ended up running into a writer's block. However I was able to get out of it by designing the map - modeling the different locations that the story took place in really helped me imagine where I wanted the story to go. So the order of my project almost went story, CAD, story again. I was a little stressed, because my prints had kept failing initially, due to the detail I put in my 3D models, but I spent some time in the CREATRspace, asking for advice from the student employees, and that helped a lot. I was even able to print a little extra part because I had extra time. I was a little nervous using Fusion 360, because I was used to onshape, but Fusion 360 actually operated a lot like onshape does, so I was able to get by with using it. However, the work was still tedious, as I remember spending three straight hours just making the forest area of the map - I would draw a circle, extrude it, chamfer it, and do that over and over again until I was satisfied with the length of the tree. Most of the 3D modeling was very repetitive, which took a long time, but I was able to get my creative kick out of the story itself. After I had first got in the hang of the coding, the rest of the story was really easy, as I just reused that coding format for the rolling mechanism. If I were to continue, I would put a little more detail into the map itself, by sacrificing some writing time. I love writing, but some of the sections of the campaign itself were definitely a little long, and I could have used that time instead to tweak the 3D modeling. 
+
 
 ## 4. Meaning
 
 *In 3–4 sentences: What does this project mean to you? Why did you choose this subject or direction? What do you want someone who experiences it to take away?*
 
----
+I chose this project because my best friend introduced me to Dungeons & Dragons, but with everyone being away at college, working, or just too busy, we haven't been able to get our entire group together to do a proper campaign in person. She had been talking to me about that for a while, and I decided that I wanted to make a change. So with this project, I made this campaign for her to experience and have fun with. I hope that when she plays this, or when other people play it, they feel the love that has gone into it, and they also have fun playing it! It is not intended to replace the magic of being with friends and playing together, but it is certainly a fun alternative. 
 
 ## 5. AI Use
 
 *In 1–3 sentences: Did you use any AI tools while building or documenting this project? If so, how?*
+I used Claude to help me format the code for Twinery and sort through my code for any errors, (there are a lot of them). Additionally, I used chat GPT for help with 3D modeling on Fusion 360 as well as I was not used to modeling on that platform. 
 
 > **Examples:**
 > - "Used Claude to help debug the p5.js portion of the sketch."
